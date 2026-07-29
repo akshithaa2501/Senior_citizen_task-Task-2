@@ -46,3 +46,6 @@ The final results are appended cleanly into a local file named `customer_visit_l
 1. Install requirements: `pip install -r requirements.txt`
 2. Start the app: `streamlit run senior_citizen_task.py`
 3. Upload your store videos into the browser dashboard and look at your generated Excel file!
+
+# Dataset Link
+https://drive.google.com/drive/folders/1LSdMPxkJAb0xG173BN3GR2b3UsqST4a5?usp=drive_link
